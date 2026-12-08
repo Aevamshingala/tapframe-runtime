@@ -1,0 +1,6 @@
+{
+  "name": "tapframe-runtime",
+  "private": true,
+  "scripts": { "build": "node copy-runtime.mjs" },
+  "devDependencies": { "tapframe": "0.1.0-beta.1" }
+}
